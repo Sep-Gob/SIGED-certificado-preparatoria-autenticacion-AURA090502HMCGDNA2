@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AURA090502HMCGDNA2
+AURA090502HMCGDNA2
